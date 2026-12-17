@@ -13,6 +13,5 @@ database_name = "estate-gold-db"
 database_id = "00000000-0000-0000-0000-000000000000"
 migrations_dir = "../migrations"
 
-JWT_SECRET = "dev-only-change-me-in-production"
 # JWT_SECRET is a Worker secret in production (wrangler secret put JWT_SECRET).
 # Local dev: copy .dev.vars.example to .dev.vars.
